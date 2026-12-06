@@ -6,7 +6,7 @@
 
 - STEP 1 のツールの名前：glossary_search_glossary、glossary_get_lecture_summary
 - STEP 2 の [tool call]：glossary_search_glossary({'query': '3レベル'})
-- STEP 3 の [tool call]：
+- STEP 3 の [tool call]：fetch_fetch({'url': 'https://modelcontextprotocol.io/'})
 - STEP 4 の [tool call]：
 - 気づき・疑問：MCPサーバーとしてツールを公開すると、エージェント側を変えなくても起動時に一覧が取得され、第3回と同じ関数がMCP経由で呼び出されることが確認できた。
 
